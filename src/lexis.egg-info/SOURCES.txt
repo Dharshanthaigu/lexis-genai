@@ -1,0 +1,7 @@
+pyproject.toml
+src/lexis/__init__.py
+src/lexis.egg-info/PKG-INFO
+src/lexis.egg-info/SOURCES.txt
+src/lexis.egg-info/dependency_links.txt
+src/lexis.egg-info/requires.txt
+src/lexis.egg-info/top_level.txt
