@@ -1,9 +1,0 @@
-fastapi
-uvicorn[standard]
-pydantic-settings
-psycopg[binary,pool]
-
-[dev]
-pytest
-httpx
-ruff
