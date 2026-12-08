@@ -7,10 +7,11 @@ dependencies = [
   "uvicorn[standard]",
   "pydantic-settings",
   "psycopg[binary,pool]",
+  "docling",
 ]
 
 [project.optional-dependencies]
-dev = ["pytest", "httpx", "ruff"]
+dev = ["pytest", "httpx", "ruff", "reportlab"]
 
 [tool.setuptools.packages.find]
 where = ["src"]
@@ -18,3 +19,7 @@ where = ["src"]
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 pythonpath = ["src"]
+markers = [
+  "integration: needs the database container running",
+  "slow: loads Docling models and takes tens of seconds",
+]
