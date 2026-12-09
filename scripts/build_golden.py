@@ -58,7 +58,7 @@ with psycopg.connect(get_settings().database_url) as conn:
                     continue
                 snippet = " ".join(qa["answers"][0]["text"].split())[:150]
                 total_snippets += 1
-                if norm(snippet)[:50] and norm(snippet)[:50] in text:
+                if len(norm(snippet)) >= 40 and norm(snippet)[:50] in text:
                     found += 1
                     answerable.append(
                         {"question": question,
